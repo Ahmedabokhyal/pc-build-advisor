@@ -1,0 +1,9 @@
+id,name,budget,purpose,description
+B001,Balanced 1440p Gaming Rig,1500,gaming,All components compatible and balanced within budget
+B002,Socket & DDR Mismatch Build,1200,gaming,Intel LGA1700 CPU paired with AM5 DDR5 motherboard and DDR4 RAM
+B003,Underpowered PSU & Case Fit Crisis,2800,workstation,RTX 4090 + ATX motherboard stuffed into Mini-ITX case with 550W PSU
+B004,Severe CPU Bottleneck & Over Budget,1300,gaming,Entry-level Core i3-12100F paired with flagship RTX 4080 Super
+B005,Thermal Limit & BIOS Update Build,1000,gaming,Ryzen 7 5700X3D on B550 with undersized 65W stock cooler
+B006,Budget Esports AM4 Rig,800,gaming,Clean entry-midrange AM4 build with zero issues
+B007,Flagship 4K Creator Workstation,2600,workstation,Core i7-14700K + RTX 4080 Super + 1000W ATX 3.0 PSU + 360mm AIO
+B008,Ryzen 9000 BIOS & GPU Bottleneck,1100,gaming,Strong Ryzen 7 9700X on B650 paired with entry-level RX 6600

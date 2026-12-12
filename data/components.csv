@@ -1,0 +1,42 @@
+id,name,category,brand,price,tdp,tier,length_mm,max_gpu_mm,wattage,max_tdp
+CPU01,AMD Ryzen 5 5600,CPU,AMD,130,65,2,0,0,0,0
+CPU02,AMD Ryzen 7 5700X3D,CPU,AMD,210,105,3,0,0,0,0
+CPU03,AMD Ryzen 5 7600X,CPU,AMD,205,105,3,0,0,0,0
+CPU04,AMD Ryzen 9 7950X,CPU,AMD,520,170,5,0,0,0,0
+CPU05,AMD Ryzen 7 9700X,CPU,AMD,330,88,4,0,0,0,0
+CPU06,Intel Core i3-12100F,CPU,Intel,95,58,1,0,0,0,0
+CPU07,Intel Core i5-14600K,CPU,Intel,260,125,3,0,0,0,0
+CPU08,Intel Core i7-14700K,CPU,Intel,380,190,5,0,0,0,0
+MB01,MSI B550M PRO-VDH WiFi,Motherboard,MSI,110,35,2,0,0,0,0
+MB02,ASUS ROG Strix X570-E,Motherboard,ASUS,230,45,4,0,0,0,0
+MB03,MSI MAG B650 Tomahawk WiFi,Motherboard,MSI,195,40,3,0,0,0,0
+MB04,ASUS TUF Gaming B650-PLUS,Motherboard,ASUS,185,40,3,0,0,0,0
+MB05,Gigabyte X670E AORUS Master,Motherboard,Gigabyte,390,55,5,0,0,0,0
+MB06,MSI PRO B760M-A WiFi DDR4,Motherboard,MSI,135,35,2,0,0,0,0
+MB07,ASUS ROG Strix Z790-E WiFi,Motherboard,ASUS,360,50,5,0,0,0,0
+MB08,ASRock B650I Lightning Mini-ITX,Motherboard,ASRock,200,35,3,0,0,0,0
+RAM01,G.Skill Ripjaws V 16GB DDR4-3200,RAM,G.Skill,42,10,2,0,0,0,0
+RAM02,Corsair Vengeance LPX 32GB DDR4-3600,RAM,Corsair,72,12,3,0,0,0,0
+RAM03,Corsair Vengeance 32GB DDR5-6000,RAM,Corsair,110,15,4,0,0,0,0
+RAM04,G.Skill Trident Z5 64GB DDR5-6000,RAM,G.Skill,215,20,5,0,0,0,0
+GPU01,AMD Radeon RX 6600 8GB,GPU,AMD,200,132,1,240,0,0,0
+GPU02,AMD Radeon RX 7600 8GB,GPU,AMD,260,165,2,245,0,0,0
+GPU03,NVIDIA GeForce RTX 4060 8GB,GPU,NVIDIA,295,115,2,242,0,0,0
+GPU04,NVIDIA GeForce RTX 4070 Super 12GB,GPU,NVIDIA,599,220,4,267,0,0,0
+GPU05,AMD Radeon RX 7800 XT 16GB,GPU,AMD,490,263,4,302,0,0,0
+GPU06,NVIDIA GeForce RTX 4080 Super 16GB,GPU,NVIDIA,999,320,5,336,0,0,0
+GPU07,NVIDIA GeForce RTX 4090 24GB,GPU,NVIDIA,1699,450,5,358,0,0,0
+PSU01,EVGA 550W Bronze,PSU,EVGA,55,0,1,0,0,550,0
+PSU02,Seasonic Core GX-650 650W Gold,PSU,Seasonic,85,0,2,0,0,650,0
+PSU03,Corsair RM750e 750W ATX 3.0,PSU,Corsair,105,0,3,0,0,750,0
+PSU04,Corsair RM850x 850W ATX 3.0,PSU,Corsair,140,0,4,0,0,850,0
+PSU05,Seasonic Vertex GX-1000 1000W ATX 3.0,PSU,Seasonic,205,0,5,0,0,1000,0
+CASE01,Cooler Master NR200 Mini-ITX,Case,Cooler Master,85,0,2,0,310,0,0
+CASE02,Fractal Design Pop Mini Air mATX,Case,Fractal Design,80,0,2,0,340,0,0
+CASE03,NZXT H5 Flow ATX Mid-Tower,Case,NZXT,95,0,3,0,365,0,0
+CASE04,Lian Li Lancool III Full ATX,Case,Lian Li,150,0,5,0,420,0,0
+COOL01,AMD Wraith Stealth Low-Profile,Cooler,AMD,20,0,1,0,0,0,65
+COOL02,Cooler Master Hyper 212 Black,Cooler,Cooler Master,35,0,2,0,0,0,150
+COOL03,Thermalright Peerless Assassin 120,Cooler,Thermalright,38,0,4,0,0,0,240
+COOL04,Arctic Liquid Freezer III 360 AIO,Cooler,Arctic,115,0,5,0,0,0,300
+COOL05,Noctua NH-L9a AM4 Low-Profile,Cooler,Noctua,45,0,2,0,0,0,95

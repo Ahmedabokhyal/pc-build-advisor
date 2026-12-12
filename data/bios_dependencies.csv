@@ -1,0 +1,4 @@
+chipset_name,cpu_id,note
+B550,CPU02,B550 boards often require an AGESA BIOS update to boot Ryzen 7 5700X3D
+B650,CPU05,B650 boards require a BIOS update to support Ryzen 9000 series CPUs
+B760,CPU08,B760 boards may require a BIOS update for 14th-Gen Intel Core i7-14700K
